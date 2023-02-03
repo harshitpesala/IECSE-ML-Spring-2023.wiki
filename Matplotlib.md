@@ -37,3 +37,5 @@ fig,ax_list = plt.subplots(2,2)
 fig.suptitle('Hello World')
 plt.show()
 ```
+![image](https://user-images.githubusercontent.com/96125778/216582713-7f120cc6-fe84-4b3c-9c8d-2c185c546c8c.png)
+
