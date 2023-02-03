@@ -127,6 +127,7 @@ To have 1 column of same subplot:
 ![image](https://user-images.githubusercontent.com/96125778/216586864-c846780a-3e5f-4827-a5da-af4607fa3d2f.png)
 
 To have a row of same subplot:
+
 ![image](https://user-images.githubusercontent.com/96125778/216586940-e49dd8d3-34f2-4c6a-93cb-26488a8cba94.png)
 
 ## Working with Labels and Axis
