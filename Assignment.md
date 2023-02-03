@@ -156,10 +156,6 @@ def insert_element(l, i, elem):
 assert(insert_element([1, 2, 3, 4,], 2, 5)[2]) == 5
 assert(insert_element([1, 5, ], 3, 5)) == [1, 5, 5]
 ```
-# Assignment 2 - NumPy Basics
-## Instructions :
-* Only Edit YOUR CODE HERE
-* Do not change the assert statements which test your functions
 
 
 
