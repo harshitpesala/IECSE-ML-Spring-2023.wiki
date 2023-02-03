@@ -119,9 +119,11 @@ ax[1].set_title('Easy as 123')
 > The first approach is a Matlab style interface and the second is an object oriented interface.
 
 > In subplots its important to understand the parameters. If the subplot parameters say (2,1,1) then it means that within a 2x1 grid create subplot 1. Hence a 2x1 grid can provide a maximum of 2 subplots and not more. Thus, if the parameter is given as (2,1,4) it will give an error although a parameter like (2,3,4) will be correct. Refer to the figure below :
+
 ![image](https://user-images.githubusercontent.com/96125778/216586786-4df792ef-220c-4eab-8fc7-53c475f45c1e.png)
 
 To have 1 column of same subplot:
+
 ![image](https://user-images.githubusercontent.com/96125778/216586864-c846780a-3e5f-4827-a5da-af4607fa3d2f.png)
 
 To have a row of same subplot:
