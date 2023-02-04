@@ -1,7 +1,7 @@
 # IECSE Machine Learning Spring Project 2023
-Welcome to the IECSE Machine Learning Spring Project 2023! This is a great chance at trying your hand at the current hottest field in tech. This winter project will get you started with the core basics of machine learning and related skills which then can be built upon to learn advanced concepts.
+Welcome to the IECSE Machine Learning Spring Project 2023! This is a great chance at trying your hand at the current hottest field in tech. This Spring project will get you started with the core basics of machine learning and related skills which then can be built upon to learn advanced concepts.
 
-This is quite an intense winter project and will require dedication and hard work. Don't be disheartened if you don't understand a topic. You can always contact one of your mentors or just post the doubt on the ML Winter Project group. Also, Google is your Anna. Make sure you try your best to understand the topic on your own first by googling it and looking up resources. This will not only make your concepts stronger but also help later on as most of the skills you'll be acquiring in the coming years, will be self-taught.
+This is quite an intense Spring project and will require dedication and hard work. Don't be disheartened if you don't understand a topic. You can always contact one of your mentors or just post the doubt on the ML Spring Project group. Also, Google is your Anna. Make sure you try your best to understand the topic on your own first by googling it and looking up resources. This will not only make your concepts stronger but also help later on as most of the skills you'll be acquiring in the coming years, will be self-taught.
 
 Best of luck!
 
@@ -26,4 +26,4 @@ Python Numpy Matplotlib Pandas Github accounts Computer/ Laptop with atleast 4GB
 ### 4. I don't know Python, can I still do this project?
 YES. Don't worry, the amount of python shown to you in the first week is about all the python you need. If we feel that we need to add a bit more, we will and inform you about it. Apart from that, it's highly recommended that you look up a bit of python on your own too!
 
-You can start by familiarizing yourself with Git. Click [here](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Introduction-To-Git) to know more.
+You can start by familiarizing yourself with Git. Click [here](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Introduction-to-Git) to know more.
