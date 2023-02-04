@@ -1,0 +1,10 @@
+### [Home](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki)
+
+### Week 1
+* [Git Setup](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Introduction-to-Git)
+* [Intro to Git](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Introduction-to-Git)
+* [Intro to Python](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Introduction-To-Python)
+* [Basic Commands in Python](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Basic-Commands-in-Python)
+* [Pandas](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Pandas)
+* [Numpy](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Numpy)
+* [Matplotlib](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Matplotlib)
