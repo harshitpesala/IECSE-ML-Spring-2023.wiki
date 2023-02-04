@@ -7,5 +7,5 @@
 * [Basic Commands in Python](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Basic-Commands-in-Python)
 * [Pandas](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Pandas)
 * [Numpy](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Numpy)
-* [Matplotlib](https://github.com/agastya2002/IECSE-ML-Winter-2020/wiki/Matplotlib)
+* [Matplotlib](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Matplotlib)
 * [Assignment](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Assignment)
