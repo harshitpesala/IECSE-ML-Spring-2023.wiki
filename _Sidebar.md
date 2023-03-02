@@ -9,3 +9,8 @@
 * [Numpy](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Numpy)
 * [Matplotlib](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Matplotlib)
 * [Assignment](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Assignment)
+
+### Week 2
+* [Regression](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Regression)
+* [Overfitting and Underfitting](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Overfitting-and-Underfitting)
+* [Assignment: Week 2](https://github.com/harshitpesala/IECSE-ML-Spring-2023/wiki/Assignment:-Week2)
